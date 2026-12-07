@@ -1,5 +1,5 @@
 # Patrick Padgett
-Telecom Billing Mediation Engineer | DevOps and Infrastructure Automation
+DevOps and Cloud Engineer — Kubernetes, Terraform, Ansible and CI/CD on AWS, Azure and GCP
 +1 816-601-5983 | pat@patpadgett.com | Greater Tampa Bay, FL - open to remote or hybrid
 linkedin.com/in/patpadgett | github.com/patpadgett | patpadgett.com
 
@@ -65,10 +65,13 @@ Operations & ITSM: on-call and Tier 2/3 escalation, troubleshooting, release and
 
 ## PROJECTS
 corkscrew | Creator and Maintainer | C, GNU Autotools, GitHub Actions | 2000 - Present | github.com/patpadgett/corkscrew
-Tunnels OpenSSH through HTTP/HTTPS proxies; 194 GitHub stars, 36 forks, GPL-2.0. Packaged in Debian, Ubuntu, Red Hat, CentOS, FreeBSD and Cygwin; reviewed in Linux Magazine (Issue 166, 2014) and 2600: The Hacker Quarterly, demonstrated in books and YouTube videos, and has its own Wikipedia article.
+Tunnels OpenSSH through HTTP/HTTPS proxies; 197 GitHub stars, 36 forks, MIT. Packaged in Debian, Ubuntu, Red Hat, CentOS, FreeBSD and Cygwin; reviewed in Linux Magazine (Issue 166, 2014) and 2600: The Hacker Quarterly, demonstrated in books and YouTube videos, and has its own Wikipedia article.
 
 undo, whom, huh | Creator | Python 3 (standard library only), pytest, GitHub Actions | 2026 | github.com/patpadgett
 Three single-file Linux tools shipped in 2026, MIT, with unit tests: undo (a shell undo button for mv, cp, rm, chmod, chown, ln, mkdir, rmdir), whom (who to ask about a file and whether they are awake, from git history; PyPI whom-cli) and huh (what is this string: 56 detectors, 110 tests in CI; PyPI whatsthis).
+
+spdng | Creator and Maintainer | Python 3 (standard library only), pytest, GitHub Actions | github.com/patpadgett/spdng
+A maintained speedtest CLI with mtr-style per-hop path analysis — a from-scratch replacement for the abandoned speedtest-cli: measures bandwidth, then shows exactly where latency and packet loss begin, hop by hop. Zero dependencies; on PyPI and Homebrew.
 
 ## EDUCATION AND PROFESSIONAL DEVELOPMENT
 Lake Career & Technical Center - Camdenton, Missouri | Certificate, Graphic Arts
