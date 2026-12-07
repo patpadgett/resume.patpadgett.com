@@ -25,7 +25,7 @@ bfm = importlib.util.module_from_spec(spec); spec.loader.exec_module(bfm)
 
 # ------------------------------------------------------------------ generic profile: what this ONE resume shows
 PROFILE = dict(
-    headline="Telecom Billing Mediation Engineer | DevOps and Infrastructure Automation",
+    headline="DevOps and Cloud Engineer — Kubernetes, Terraform, Ansible and CI/CD on AWS, Azure and GCP",
     summary="primary",
     # KEY ACHIEVEMENTS: substrings of master achievement bullets, in display order (the signature trio + the $50M program)
     achievements=["Saved $2 million", "throughput 250%", "mean-time-to-resolution 50%", "$50M replacement"],
