@@ -62,6 +62,7 @@ Cloud, containers & virtualization: AWS (EC2, S3, RDS, VPC), Microsoft Azure (VM
 Monitoring & observability: ELK Stack (Elasticsearch, Logstash, Kibana), Splunk, Dynatrace, Prometheus, Grafana, centralized logging, alerting and dashboards, SLOs/SLIs, on-call incident response, postmortems and root cause analysis (RCA), SRE practices
 Programming & scripting: Python, Perl, PHP, Ruby, C / C++ / C#, Java, JavaScript / TypeScript, SQL, bash / ksh / zsh, PowerShell; Ruby on Rails, Django, .NET Core, REST API design; Oracle, MySQL, PostgreSQL
 Operations & ITSM: on-call and Tier 2/3 escalation, troubleshooting, release and change management, capacity planning, backup and disaster recovery, SOPs and runbooks, vendor management, ITIL, SDLC (Agile, Scrum, Waterfall), Jira Service Management, Confluence
+PKI & TLS: X.509 certificate issuance and SAN management, internal CA tooling, TLS proxying and termination, SSH infrastructure, RADIUS, site-to-site VPN
 
 ## PROJECTS
 corkscrew | Creator and Maintainer | C, GNU Autotools, GitHub Actions | 2000 - Present | github.com/patpadgett/corkscrew
@@ -78,4 +79,4 @@ Lake Career & Technical Center - Camdenton, Missouri | Certificate, Graphic Arts
 - Self-directed study in DevOps practices and Infrastructure as Code (2017 - 2018) leading directly to the Jabil Senior Infrastructure Automation Engineer role.
 
 ## KEYWORDS
-Linux, Unix, RHEL, Ansible, Terraform, Docker, Kubernetes, AWS, Azure, GCP, CI/CD, Azure DevOps, Jenkins, GitLab CI, GitHub Actions, Python, Perl, Bash, PowerShell, C, C#, .NET, ELK, Splunk, Dynatrace, Prometheus, Grafana, Oracle, SQL, Billing Mediation, Mediation Rules, CDR, EDR, AMA, Rating, Charging, Data Reconciliation, BSS/OSS, Revenue Assurance, Telecom, Tier III Support, Incident Response, Root Cause Analysis, ITIL, SRE, Infrastructure as Code, Site-to-Site VPN, RADIUS, Order-to-Cash, Quote-to-Cash, Microservices, ServiceNow, Jira
+Linux, Unix, RHEL, Ansible, Terraform, Docker, Kubernetes, AWS, Azure, GCP, CI/CD, Azure DevOps, Jenkins, GitLab CI, GitHub Actions, Python, Perl, Bash, PowerShell, C, C#, .NET, ELK, Splunk, Dynatrace, Prometheus, Grafana, Oracle, SQL, Billing Mediation, Mediation Rules, CDR, EDR, AMA, Rating, Charging, Data Reconciliation, BSS/OSS, Revenue Assurance, Telecom, Tier III Support, Incident Response, Root Cause Analysis, ITIL, SRE, Infrastructure as Code, Site-to-Site VPN, RADIUS, Order-to-Cash, Quote-to-Cash, Microservices, ServiceNow, Jira, PKI, TLS, X.509, Certificate Management
